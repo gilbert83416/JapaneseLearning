@@ -101,8 +101,41 @@
         <li><a href="{{ '/單字/單字總表.html' | relative_url }}">單字總表</a></li>
         <li><a href="{{ '/單字/井上單字.html' | relative_url }}">井上單字</a></li>
       </ul>
+
+      <details>
+        <summary>N5 全單字（748）</summary>
+        <ul>
+          <li><a href="{{ '/單字/N5單字.html' | relative_url }}">📋 詞表（50音順）</a></li>
+        </ul>
+        <details>
+          <summary>例句 748 句</summary>
+          <ul>
+            {% assign gyou = "あ,か,さ,た,な,は,ま,や,ら,わ" | split: "," %}
+            {% for g in gyou %}
+            <li><a href="{{ '/單字/N5例句/' | append: g | append: '行.html' | relative_url }}">{{ g }}行</a></li>
+            {% endfor %}
+          </ul>
+        </details>
+      </details>
+
+      <details>
+        <summary>N4 全單字（901）</summary>
+        <ul>
+          <li><a href="{{ '/單字/N4單字.html' | relative_url }}">📋 詞表（50音順）</a></li>
+        </ul>
+        <details>
+          <summary>例句 901 句</summary>
+          <ul>
+            {% assign gyou4 = "あ,か,さ,た,な,は,ま,や,ら,わ" | split: "," %}
+            {% for g in gyou4 %}
+            <li><a href="{{ '/單字/N4例句/' | append: g | append: '行.html' | relative_url }}">{{ g }}行</a></li>
+            {% endfor %}
+          </ul>
+        </details>
+      </details>
+
       <details open>
-        <summary>依主題</summary>
+        <summary>依主題（16）</summary>
         <ul>
           <li><a href="{{ '/單字/主題/季節與天氣.html' | relative_url }}">季節與天氣</a></li>
           <li><a href="{{ '/單字/主題/交通與方向.html' | relative_url }}">交通與方向</a></li>
