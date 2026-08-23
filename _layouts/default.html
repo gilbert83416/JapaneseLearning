@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | default: site.title }}</title>
+<link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+<style>
+  .layout { display: flex; align-items: flex-start; }
+  .sidebar {
+    width: 270px;
+    flex-shrink: 0;
+    max-height: 100vh;
+    overflow-y: auto;
+    position: sticky;
+    top: 0;
+    background: #f6f8fa;
+    border-right: 1px solid #e1e4e8;
+    padding: 20px 16px;
+    box-sizing: border-box;
+    font-size: 14px;
+  }
+  .sidebar a { color: #159957; text-decoration: none; word-break: break-word; }
+  .sidebar a:hover { text-decoration: underline; }
+  .sidebar .home-link { display: block; font-weight: 700; font-size: 16px; margin-bottom: 16px; color: #155799; }
+  .sidebar summary { cursor: pointer; font-weight: 600; margin: 10px 0 4px; color: #155799; outline: none; }
+  .sidebar details details summary { font-weight: 500; font-size: 13px; color: #333; margin-left: 4px; }
+  .sidebar ul { list-style: none; margin: 4px 0 4px 10px; padding: 0; }
+  .sidebar li { margin: 3px 0; }
+  .layout .main-content { max-width: none; margin: 0; padding: 0; flex: 1; min-width: 0; }
+  .layout .main-content .content-body { padding: 2rem 3rem; }
+  @media (max-width: 800px) {
+    .layout { flex-direction: column; }
+    .sidebar { width: auto; max-height: none; position: static; border-right: none; border-bottom: 1px solid #e1e4e8; }
+    .layout .main-content .content-body { padding: 1.5rem; }
+  }
+</style>
+</head>
+<body>
+<div class="layout">
+  <nav class="sidebar">
+    <a class="home-link" href="{{ '/' | relative_url }}">🏠 日文 N5-N4 Wiki</a>
+
+    <details open>
+      <summary>📖 文法</summary>
+      <ul>
+        <li><a href="{{ '/文法/N5文法.html' | relative_url }}">N5 文法</a></li>
+        <li><a href="{{ '/文法/N4文法.html' | relative_url }}">N4 文法</a></li>
+        <li><a href="{{ '/文法/動詞形容詞變化表.html' | relative_url }}">動詞・形容詞變化表</a></li>
+      </ul>
+    </details>
+
+    <details open>
+      <summary>📚 單字</summary>
+      <ul>
+        <li><a href="{{ '/單字/單字總表.html' | relative_url }}">單字總表</a></li>
+        <li><a href="{{ '/單字/井上單字.html' | relative_url }}">井上單字</a></li>
+      </ul>
+      <details open>
+        <summary>依主題</summary>
+        <ul>
+          <li><a href="{{ '/單字/主題/季節與天氣.html' | relative_url }}">季節與天氣</a></li>
+          <li><a href="{{ '/單字/主題/交通與方向.html' | relative_url }}">交通與方向</a></li>
+          <li><a href="{{ '/單字/主題/食物與水果.html' | relative_url }}">食物與水果</a></li>
+          <li><a href="{{ '/單字/主題/顏色與形狀.html' | relative_url }}">顏色與形狀</a></li>
+          <li><a href="{{ '/單字/主題/動物.html' | relative_url }}">動物</a></li>
+          <li><a href="{{ '/單字/主題/家庭與人際.html' | relative_url }}">家庭與人際</a></li>
+          <li><a href="{{ '/單字/主題/身體與健康.html' | relative_url }}">身體與健康</a></li>
+          <li><a href="{{ '/單字/主題/時間與日期.html' | relative_url }}">時間與日期</a></li>
+          <li><a href="{{ '/單字/主題/學校與職業.html' | relative_url }}">學校與職業</a></li>
+          <li><a href="{{ '/單字/主題/購物與金錢.html' | relative_url }}">購物與金錢</a></li>
+          <li><a href="{{ '/單字/主題/居家與場所.html' | relative_url }}">居家與場所</a></li>
+          <li><a href="{{ '/單字/主題/興趣與運動.html' | relative_url }}">興趣與運動</a></li>
+          <li><a href="{{ '/單字/主題/感情與形容詞.html' | relative_url }}">感情與形容詞</a></li>
+          <li><a href="{{ '/單字/主題/常用動詞.html' | relative_url }}">常用動詞</a></li>
+          <li><a href="{{ '/單字/主題/數字與助數詞.html' | relative_url }}">數字與助數詞</a></li>
+          <li><a href="{{ '/單字/主題/日本旅遊常見例句.html' | relative_url }}">日本旅遊常見例句</a></li>
+        </ul>
+      </details>
+    </details>
+  </nav>
+
+  <main class="main-content">
+    <section class="page-header">
+      <h1 class="project-name">{{ page.title | default: site.title }}</h1>
+      <h2 class="project-tagline">{{ page.description | default: site.description }}</h2>
+    </section>
+    <div class="content-body">
+      {{ content }}
+    </div>
+  </main>
+</div>
+</body>
+</html>
