@@ -22,6 +22,7 @@
 
 ## 單字主題
 
+- [N5 例句 ── あ行（149 字）](https://gilbert83416.github.io/JapaneseLearning/單字/N5例句/あ行.html): 內容小節：あ、い、う、え、お
 - [JLPT N5 全單字（748 字・50音順）](https://gilbert83416.github.io/JapaneseLearning/單字/N5單字.html): 把互為反義的字成對背，比單獨背一個字有效率。
 - [交通與方向](https://gilbert83416.github.io/JapaneseLearning/單字/主題/交通與方向.html): 內容小節：交通工具、方向・位置、動詞、例句
 - [動物](https://gilbert83416.github.io/JapaneseLearning/單字/主題/動物.html): 內容小節：寵物・家畜、野生動物、動詞・相關表現、例句
