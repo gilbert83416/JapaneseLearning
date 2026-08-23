@@ -1,0 +1,30 @@
+title: 日文 N5-N4 單字文法 Wiki
+description: N5〜N4 日文單字、文法整理，依主題分類並互相連結
+theme: jekyll-theme-cayman
+
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-titles-from-headings
+
+relative_links:
+  enabled: true
+  collections: true
+
+optional_front_matter:
+  remove_originals: true
+
+readme_index:
+  with_frontmatter: true
+
+titles_from_headings:
+  enabled: true
+  strip_title: false
+  collections: true
+
+exclude:
+  - 歌詞
+  - .obsidian
+  - vendor
+  - node_modules
