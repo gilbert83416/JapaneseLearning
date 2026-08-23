@@ -1,0 +1,40 @@
+# 日文 N5-N4 單字文法 Wiki
+
+> N5〜N4 日文學習筆記：單字依主題分類（每詞含漢字／假名／羅馬拼音／詞性／中文意思／等級）、
+> 文法含助詞與動詞形容詞變化系統，各頁以連結互相關聯。語言為繁體中文＋日文。
+
+線上版：https://gilbert83416.github.io/JapaneseLearning
+
+## 總覽
+
+- [日文 N5-N4 單字文法 Wiki](https://gilbert83416.github.io/JapaneseLearning/README.html): 這是一份以「主題」串連的 N5〜N4 日文學習筆記。每個主題頁都包含 漢字／假名／羅馬拼音／詞性／中文意思，並附例句；主題與主題之間用連結互相關聯（例如「季節與天氣」會連到「顏色與形狀」「常用動詞」等
+
+## 文法
+
+- [N5 文法整理](https://gilbert83416.github.io/JapaneseLearning/文法/N5文法.html): 句型：〜ませんか（邀約）／〜ましょう（提議）
+- [N4 文法整理](https://gilbert83416.github.io/JapaneseLearning/文法/N4文法.html): 普通形是說話語氣、接續複雜句型（〜と思う、〜と言う、〜前に等）的基礎。
+- [動詞・形容詞變化表（第一〜第五變化系統）](https://gilbert83416.github.io/JapaneseLearning/文法/動詞形容詞變化表.html): 形容詞可以銜接「たら」（一旦）和「たり」（舉例）。和動詞變化的時候一樣，只要觀察過去式的變化（「た」的接法）就知道他們銜接的方式。
+
+## 單字索引
+
+- [單字總表（N5〜N4）](https://gilbert83416.github.io/JapaneseLearning/單字/單字總表.html): 本表是所有主題單字頁的入口。每個主題頁格式統一：
+- [井上一宏單字（動詞・形容詞篇）](https://gilbert83416.github.io/JapaneseLearning/單字/井上單字.html): 內容小節：🔗 季節與天氣（延伸：季節與天氣）、🔗 交通與方向（延伸：交通與方向）、🔗 食物與水果（延伸：食物與水果）、🔗 顏色與形狀（延伸：顏色與形狀）、🔗 動物（延伸：動物）、🔗 家庭與人際（延伸：家庭與人際）、🔗 身體與健康（延伸：身體
+
+## 單字主題
+
+- [交通與方向](https://gilbert83416.github.io/JapaneseLearning/單字/主題/交通與方向.html): 內容小節：交通工具、方向・位置、動詞、例句
+- [動物](https://gilbert83416.github.io/JapaneseLearning/單字/主題/動物.html): 內容小節：寵物・家畜、野生動物、動詞・相關表現、例句
+- [季節與天氣](https://gilbert83416.github.io/JapaneseLearning/單字/主題/季節與天氣.html): 內容小節：季節、天氣・氣象、動詞（天氣專用）、形容詞（描述天氣、溫度）、例句
+- [學校與職業](https://gilbert83416.github.io/JapaneseLearning/單字/主題/學校與職業.html): 內容小節：學校用語、職業、動詞、例句
+- [家庭與人際](https://gilbert83416.github.io/JapaneseLearning/單字/主題/家庭與人際.html): 內容小節：家人稱謂（重要：自己家 vs 對方家用詞不同）、人際・稱呼、例句
+- [居家與場所](https://gilbert83416.github.io/JapaneseLearning/單字/主題/居家與場所.html): 內容小節：房間・家具、公共場所、動詞、例句
+- [常用動詞總表](https://gilbert83416.github.io/JapaneseLearning/單字/主題/常用動詞.html): 內容小節：動作動詞（第一類／五段）、動作動詞（第二類／一段）、第三類（不規則）、例句
+- [感情與形容詞](https://gilbert83416.github.io/JapaneseLearning/單字/主題/感情與形容詞.html): 內容小節：心情・感情、性格・評價、常用一般形容詞、例句
+- [數字與助數詞](https://gilbert83416.github.io/JapaneseLearning/單字/主題/數字與助數詞.html): 十位數（10〜90）：
+- [日本旅遊常見例句](https://gilbert83416.github.io/JapaneseLearning/單字/主題/日本旅遊常見例句.html): 這頁不是單字表，而是依「旅遊情境」整理的實用句子，方便直接套用。每句都附平假名讀音；相關單字可以點連結回對應主題頁複習。
+- [時間與日期](https://gilbert83416.github.io/JapaneseLearning/單字/主題/時間與日期.html): 一月（いちがつ）〜十二月（じゅうにがつ）：月份用數字＋月即可，注意「四月＝しがつ」「七月＝しちがつ」「九月＝くがつ」讀音特殊。
+- [興趣與運動](https://gilbert83416.github.io/JapaneseLearning/單字/主題/興趣與運動.html): 內容小節：興趣・嗜好、運動項目、休閒動詞、例句
+- [購物與金錢](https://gilbert83416.github.io/JapaneseLearning/單字/主題/購物與金錢.html): 內容小節：店家・場所、金錢・購物用語、動詞、例句
+- [身體與健康](https://gilbert83416.github.io/JapaneseLearning/單字/主題/身體與健康.html): 內容小節：身體部位、症狀・看醫生、動詞、例句
+- [顏色與形狀](https://gilbert83416.github.io/JapaneseLearning/單字/主題/顏色與形狀.html): 內容小節：顏色、形狀、例句
+- [食物與水果](https://gilbert83416.github.io/JapaneseLearning/單字/主題/食物與水果.html): 內容小節：主食・料理、飲料、水果、味道形容詞、動詞、例句
