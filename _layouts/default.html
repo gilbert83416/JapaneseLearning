@@ -30,6 +30,20 @@
   .sidebar li { margin: 3px 0; }
   .page-header { background: linear-gradient(120deg, #1b3a6b, #2b7de9); }
   .btn { color: #2b7de9; }
+  /* 橫幅裡的標題強制白色（蓋掉主題把 .main-content 內標題設成綠色的規則） */
+  .main-content .page-header .project-name,
+  .main-content .page-header .project-tagline {
+    color: #ffffff;
+  }
+  /* 內文標題改黑色，不要用主題預設的綠色 */
+  .main-content .content-body h1,
+  .main-content .content-body h2,
+  .main-content .content-body h3,
+  .main-content .content-body h4,
+  .main-content .content-body h5,
+  .main-content .content-body h6 {
+    color: #1a1a1a;
+  }
   .layout .main-content {
     max-width: 100%;
     margin: 0;
