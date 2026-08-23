@@ -44,15 +44,30 @@
     word-break: break-word;
   }
   .layout .main-content .content-body { padding: 2rem 3rem; max-width: 100%; overflow-x: auto; }
+  .nav-toggle { display: none; }
+  .hamburger-btn { display: none; }
   @media (max-width: 800px) {
     .layout { flex-direction: column; align-items: stretch; }
-    .sidebar { width: 100%; max-height: none; position: static; border-right: none; border-bottom: 1px solid #e1e4e8; }
+    .hamburger-btn {
+      display: block;
+      cursor: pointer;
+      padding: 12px 16px;
+      background: #0a58ca;
+      color: #fff;
+      font-weight: 600;
+      font-size: 15px;
+      user-select: none;
+    }
+    .sidebar { display: none; width: 100%; max-height: none; position: static; border-right: none; border-bottom: 1px solid #e1e4e8; }
+    .nav-toggle:checked ~ .layout .sidebar { display: block; }
     .layout .main-content { width: 100%; }
     .layout .main-content .content-body { padding: 1.5rem; }
   }
 </style>
 </head>
 <body>
+<input type="checkbox" id="nav-toggle" class="nav-toggle">
+<label for="nav-toggle" class="hamburger-btn">☰ 選單</label>
 <div class="layout">
   <nav class="sidebar">
     <a class="home-link" href="{{ '/' | relative_url }}">🏠 日文 N5-N4 Wiki</a>
