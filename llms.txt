@@ -25,6 +25,14 @@
 - [か行](https://gilbert83416.github.io/JapaneseLearning/か行.html)
 - [N4 例句 ── あ行（159 字）](https://gilbert83416.github.io/JapaneseLearning/單字/N4例句/あ行.html): 內容小節：あ、い、う、え、お
 - [N4 例句 ── か行（193 字）](https://gilbert83416.github.io/JapaneseLearning/單字/N4例句/か行.html): 內容小節：か、き、く、け、こ
+- [N4 例句 ── さ行（163 字）](https://gilbert83416.github.io/JapaneseLearning/單字/N4例句/さ行.html): 內容小節：さ、し、す、せ、そ
+- [N4 例句 ── た行（116 字）](https://gilbert83416.github.io/JapaneseLearning/單字/N4例句/た行.html): 內容小節：た、ち、つ、て、と
+- [N4 例句 ── な行（48 字）](https://gilbert83416.github.io/JapaneseLearning/單字/N4例句/な行.html): 內容小節：な、に、ぬ、ね、の
+- [N4 例句 ── は行（104 字）](https://gilbert83416.github.io/JapaneseLearning/單字/N4例句/は行.html): 內容小節：は、ひ、ふ、へ、ほ
+- [N4 例句 ── ま行（51 字）](https://gilbert83416.github.io/JapaneseLearning/單字/N4例句/ま行.html): 內容小節：ま、み、む、め、も
+- [N4 例句 ── や行（38 字）](https://gilbert83416.github.io/JapaneseLearning/單字/N4例句/や行.html): 內容小節：や、ゆ、よ
+- [N4 例句 ── ら行（19 字）](https://gilbert83416.github.io/JapaneseLearning/單字/N4例句/ら行.html): 內容小節：ら
+- [N4 例句 ── わ行（10 字）](https://gilbert83416.github.io/JapaneseLearning/單字/N4例句/わ行.html): 內容小節：わ、🎉 N4 例句全 901 字完成
 - [JLPT N4 全單字（901 字・50音順）](https://gilbert83416.github.io/JapaneseLearning/單字/N4單字.html): 文法對照：N4 文法｜動詞・形容詞變化表
 - [N5 例句 ── あ行（149 字）](https://gilbert83416.github.io/JapaneseLearning/單字/N5例句/あ行.html): 內容小節：あ、い、う、え、お
 - [N5 例句 ── か行（132 字）](https://gilbert83416.github.io/JapaneseLearning/單字/N5例句/か行.html): 內容小節：か、き、く、け、こ
