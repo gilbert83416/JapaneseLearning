@@ -23,6 +23,7 @@
 ## 單字主題
 
 - [か行](https://gilbert83416.github.io/JapaneseLearning/か行.html)
+- [JLPT N4 全單字（901 字・50音順）](https://gilbert83416.github.io/JapaneseLearning/單字/N4單字.html): 文法對照：N4 文法｜動詞・形容詞變化表
 - [N5 例句 ── あ行（149 字）](https://gilbert83416.github.io/JapaneseLearning/單字/N5例句/あ行.html): 內容小節：あ、い、う、え、お
 - [N5 例句 ── か行（132 字）](https://gilbert83416.github.io/JapaneseLearning/單字/N5例句/か行.html): 內容小節：か、き、く、け、こ
 - [N5 例句 ── さ行（103 字）](https://gilbert83416.github.io/JapaneseLearning/單字/N5例句/さ行.html): 內容小節：さ、し、す、せ、そ
