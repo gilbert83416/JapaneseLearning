@@ -6,7 +6,9 @@
 <title>{{ page.title | default: site.title }}</title>
 <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
 <style>
-  .layout { display: flex; align-items: flex-start; }
+  html, body { max-width: 100%; overflow-x: hidden; }
+  * { box-sizing: border-box; }
+  .layout { display: flex; align-items: flex-start; max-width: 100%; }
   .sidebar {
     width: 270px;
     flex-shrink: 0;
@@ -17,21 +19,33 @@
     background: #f6f8fa;
     border-right: 1px solid #e1e4e8;
     padding: 20px 16px;
-    box-sizing: border-box;
     font-size: 14px;
   }
   .sidebar a { color: #159957; text-decoration: none; word-break: break-word; }
   .sidebar a:hover { text-decoration: underline; }
-  .sidebar .home-link { display: block; font-weight: 700; font-size: 16px; margin-bottom: 16px; color: #155799; }
-  .sidebar summary { cursor: pointer; font-weight: 600; margin: 10px 0 4px; color: #155799; outline: none; }
-  .sidebar details details summary { font-weight: 500; font-size: 13px; color: #333; margin-left: 4px; }
+  .sidebar .home-link { display: block; font-weight: 700; font-size: 16px; margin-bottom: 16px; color: #0969da; }
+  .sidebar summary { cursor: pointer; font-weight: 600; margin: 10px 0 4px; color: #0969da; outline: none; }
+  .sidebar details details summary { font-weight: 600; font-size: 13px; color: #0969da; margin-left: 4px; }
   .sidebar ul { list-style: none; margin: 4px 0 4px 10px; padding: 0; }
   .sidebar li { margin: 3px 0; }
-  .layout .main-content { max-width: none; margin: 0; padding: 0; flex: 1; min-width: 0; }
-  .layout .main-content .content-body { padding: 2rem 3rem; }
+  .layout .main-content {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    flex: 1 1 0%;
+    min-width: 0;
+  }
+  .layout .main-content .page-header { max-width: 100%; }
+  .layout .main-content .project-name,
+  .layout .main-content .project-tagline {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+  .layout .main-content .content-body { padding: 2rem 3rem; max-width: 100%; overflow-x: auto; }
   @media (max-width: 800px) {
-    .layout { flex-direction: column; }
-    .sidebar { width: auto; max-height: none; position: static; border-right: none; border-bottom: 1px solid #e1e4e8; }
+    .layout { flex-direction: column; align-items: stretch; }
+    .sidebar { width: 100%; max-height: none; position: static; border-right: none; border-bottom: 1px solid #e1e4e8; }
+    .layout .main-content { width: 100%; }
     .layout .main-content .content-body { padding: 1.5rem; }
   }
 </style>
