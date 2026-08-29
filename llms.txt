@@ -11,7 +11,7 @@
 
 ## 文法
 
-- [N5 文法整理](https://gilbert83416.github.io/JapaneseLearning/文法/N5文法.html): 句型：〜ませんか（邀約）／〜ましょう（提議）
+- [N5 文法整理](https://gilbert83416.github.io/JapaneseLearning/文法/N5文法.html): 助詞的難點不是「一個助詞一個意思」，而是同一個助詞有好幾種用法。以下每個助詞把用法拆開，各配例句。
 - [N4 文法整理](https://gilbert83416.github.io/JapaneseLearning/文法/N4文法.html): 普通形是說話語氣、接續複雜句型（〜と思う、〜と言う、〜前に等）的基礎。
 - [動詞・形容詞變化表（第一〜第五變化系統）](https://gilbert83416.github.io/JapaneseLearning/文法/動詞形容詞變化表.html): 形容詞可以銜接「たら」（一旦）和「たり」（舉例）。和動詞變化的時候一樣，只要觀察過去式的變化（「た」的接法）就知道他們銜接的方式。
 
