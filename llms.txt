@@ -45,7 +45,7 @@
 - [N5 例句 ── ら行（21 字）](https://gilbert83416.github.io/JapaneseLearning/單字/N5例句/ら行.html): 內容小節：ら、り、れ、ろ
 - [N5 例句 ── わ行（10 字）](https://gilbert83416.github.io/JapaneseLearning/單字/N5例句/わ行.html): 內容小節：わ、🎉 N5 例句全 748 字完成
 - [JLPT N5 全單字（748 字・50音順）](https://gilbert83416.github.io/JapaneseLearning/單字/N5單字.html): 把互為反義的字成對背，比單獨背一個字有效率。
-- [交通與方向](https://gilbert83416.github.io/JapaneseLearning/單字/主題/交通與方向.html): 內容小節：交通工具、方向・位置、動詞、例句
+- [交通與方向](https://gilbert83416.github.io/JapaneseLearning/單字/主題/交通與方向.html): 單獨當方位詞時用訓讀，跟其他漢字組成詞時多半變音讀：
 - [動物](https://gilbert83416.github.io/JapaneseLearning/單字/主題/動物.html): 內容小節：寵物・家畜、野生動物、動詞・相關表現、例句
 - [器具與開關（電器・門窗・開關動作）](https://gilbert83416.github.io/JapaneseLearning/單字/主題/器具與開關.html): 這一頁把「電器、門窗、器具」和「開／關」的動作放在一起，因為日文最容易搞混的自他動詞配對幾乎都集中在這個情境。先看單字，再看下方的配對整理。
 - [季節與天氣](https://gilbert83416.github.io/JapaneseLearning/單字/主題/季節與天氣.html): 內容小節：季節、天氣・氣象、動詞（天氣專用）、形容詞（描述天氣、溫度）、例句
