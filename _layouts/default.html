@@ -92,6 +92,10 @@
         <li><a href="{{ '/文法/N5文法.html' | relative_url }}">N5 文法</a></li>
         <li><a href="{{ '/文法/N4文法.html' | relative_url }}">N4 文法</a></li>
         <li><a href="{{ '/文法/動詞形容詞變化表.html' | relative_url }}">動詞・形容詞變化表</a></li>
+        <li><a href="{{ '/文法/授受表現.html' | relative_url }}">授受表現</a></li>
+        <li><a href="{{ '/文法/敬語対照表.html' | relative_url }}">敬語対照表</a></li>
+        <li><a href="{{ '/文法/接續詞.html' | relative_url }}">接續詞</a></li>
+        <li><a href="{{ '/文法/こそあど完整系統.html' | relative_url }}">こそあど完整系統</a></li>
       </ul>
     </details>
 
@@ -135,26 +139,12 @@
       </details>
 
       <details open>
-        <summary>依主題（18）</summary>
+        <summary>依主題（25）</summary>
         <ul>
-          <li><a href="{{ '/單字/主題/季節與天氣.html' | relative_url }}">季節與天氣</a></li>
-          <li><a href="{{ '/單字/主題/交通與方向.html' | relative_url }}">交通與方向</a></li>
-          <li><a href="{{ '/單字/主題/食物與水果.html' | relative_url }}">食物與水果</a></li>
-          <li><a href="{{ '/單字/主題/顏色與形狀.html' | relative_url }}">顏色與形狀</a></li>
-          <li><a href="{{ '/單字/主題/動物.html' | relative_url }}">動物</a></li>
-          <li><a href="{{ '/單字/主題/家庭與人際.html' | relative_url }}">家庭與人際</a></li>
-          <li><a href="{{ '/單字/主題/身體與健康.html' | relative_url }}">身體與健康</a></li>
-          <li><a href="{{ '/單字/主題/時間與日期.html' | relative_url }}">時間與日期</a></li>
-          <li><a href="{{ '/單字/主題/學校與職業.html' | relative_url }}">學校與職業</a></li>
-          <li><a href="{{ '/單字/主題/購物與金錢.html' | relative_url }}">購物與金錢</a></li>
-          <li><a href="{{ '/單字/主題/居家與場所.html' | relative_url }}">居家與場所</a></li>
-          <li><a href="{{ '/單字/主題/興趣與運動.html' | relative_url }}">興趣與運動</a></li>
-          <li><a href="{{ '/單字/主題/感情與形容詞.html' | relative_url }}">感情與形容詞</a></li>
-          <li><a href="{{ '/單字/主題/常用動詞.html' | relative_url }}">常用動詞</a></li>
-          <li><a href="{{ '/單字/主題/數字與助數詞.html' | relative_url }}">數字與助數詞</a></li>
-          <li><a href="{{ '/單字/主題/日本旅遊常見例句.html' | relative_url }}">日本旅遊常見例句</a></li>
-          <li><a href="{{ '/單字/主題/器具與開關.html' | relative_url }}">器具與開關</a></li>
-          <li><a href="{{ '/單字/主題/家中日常生活.html' | relative_url }}">家中日常生活</a></li>
+          {% assign topics = "季節與天氣,交通與方向,食物與水果,顏色與形狀,動物,家庭與人際,身體與健康,時間與日期,學校與職業,購物與金錢,居家與場所,興趣與運動,感情與形容詞,常用動詞,數字與助數詞,日本旅遊常見例句,器具與開關,家中日常生活,服裝與配件,副詞總表,職場與工作,自然與地理,思考與言語行為,通訊與郵務,日本文化與節慶" | split: "," %}
+          {% for tp in topics %}
+          <li><a href="{{ '/單字/主題/' | append: tp | append: '.html' | relative_url }}">{{ tp }}</a></li>
+          {% endfor %}
         </ul>
       </details>
     </details>
