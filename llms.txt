@@ -11,7 +11,7 @@
 
 ## 文法
 
-- [N5 文法整理](https://gilbert83416.github.io/JapaneseLearning/文法/N5文法.html): 助詞的難點不是「一個助詞一個意思」，而是同一個助詞有好幾種用法。以下每個助詞把用法拆開，各配例句。
+- [N5 文法整理](https://gilbert83416.github.io/JapaneseLearning/文法/N5文法.html): 句型：〜ませんか（邀約）／〜ましょう（提議）
 - [N4 文法整理](https://gilbert83416.github.io/JapaneseLearning/文法/N4文法.html): 普通形是說話語氣、接續複雜句型（〜と思う、〜と言う、〜前に等）的基礎。
 - [動詞・形容詞變化表（第一〜第五變化系統）](https://gilbert83416.github.io/JapaneseLearning/文法/動詞形容詞變化表.html): 形容詞可以銜接「たら」（一旦）和「たり」（舉例）。和動詞變化的時候一樣，只要觀察過去式的變化（「た」的接法）就知道他們銜接的方式。
 
@@ -50,6 +50,7 @@
 - [器具與開關（電器・門窗・開關動作）](https://gilbert83416.github.io/JapaneseLearning/單字/主題/器具與開關.html): 這一頁把「電器、門窗、器具」和「開／關」的動作放在一起，因為日文最容易搞混的自他動詞配對幾乎都集中在這個情境。先看單字，再看下方的配對整理。
 - [季節與天氣](https://gilbert83416.github.io/JapaneseLearning/單字/主題/季節與天氣.html): 內容小節：季節、天氣・氣象、動詞（天氣專用）、形容詞（描述天氣、溫度）、例句
 - [學校與職業](https://gilbert83416.github.io/JapaneseLearning/單字/主題/學校與職業.html): 內容小節：學校用語、職業、動詞、例句
+- [家中日常生活（依房間分區）](https://gilbert83416.github.io/JapaneseLearning/單字/主題/家中日常生活.html): 這頁按房間走一遍家裡，補上另外兩頁沒收的生活細節（地板、牆壁、櫃子、沙發、浴缸、馬桶、鏡子等），最後接一天的生活動線。
 - [家庭與人際](https://gilbert83416.github.io/JapaneseLearning/單字/主題/家庭與人際.html): 內容小節：家人稱謂（重要：自己家 vs 對方家用詞不同）、人際・稱呼、例句
 - [居家與場所](https://gilbert83416.github.io/JapaneseLearning/單字/主題/居家與場所.html): 內容小節：房間・家具、公共場所、動詞、例句
 - [常用動詞總表](https://gilbert83416.github.io/JapaneseLearning/單字/主題/常用動詞.html): 內容小節：動作動詞（第一類／五段）、動作動詞（第二類／一段）、第三類（不規則）、例句
