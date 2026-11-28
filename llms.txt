@@ -75,3 +75,4 @@
 - [授受表現（あげる・もらう・くれる）](https://gilbert83416.github.io/JapaneseLearning/文法/授受表現.html): 中文「給」一個字搞定，日文要看東西往哪個方向移動，而且說話者永遠是座標原點。這一頁是 N4 的分水嶺。
 - [接續詞（句子的連接）](https://gilbert83416.github.io/JapaneseLearning/文法/接續詞.html): 接續詞放在句首，連接前後兩句。重點不是意思，而是能不能放句中、以及同義詞之間的細微差別。
 - [敬語対照表（尊敬語・謙讓語・丁寧語）](https://gilbert83416.github.io/JapaneseLearning/文法/敬語対照表.html): 把兩層敬語疊在一起是錯的，日本人聽起來反而刺耳。
+- [疑問詞總表（what・who・when・where・why・how）](https://gilbert83416.github.io/JapaneseLearning/文法/疑問詞總表.html): 疑問詞本身不難，難的是哪個疑問詞該配哪種答案——聽解的錯誤選項幾乎都靠這點設陷阱。
