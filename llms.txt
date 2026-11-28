@@ -71,6 +71,7 @@
 - [顏色與形狀](https://gilbert83416.github.io/JapaneseLearning/單字/主題/顏色與形狀.html): 內容小節：顏色、形狀、例句
 - [食物與水果](https://gilbert83416.github.io/JapaneseLearning/單字/主題/食物與水果.html): 內容小節：主食・料理、飲料、水果、味道形容詞、動詞、例句
 - [こそあど完整系統（指示詞）](https://gilbert83416.github.io/JapaneseLearning/文法/こそあど完整系統.html): 日文的指示詞是一張四欄（こ・そ・あ・ど）× 六軸的規則表。背會這張表，一次解決幾十個詞。
+- [授受動詞整理（方向 × 助詞速查）](https://gilbert83416.github.io/JapaneseLearning/文法/授受動詞整理.html): 📌 兩頁分工：授受表現 是文法深入解說（〜てあげる／てもらう／てくれる、敬語版、請求句型階梯）；本頁是速查與練習，而且把 貸す／借りる／渡す 這類帶方向的動詞一起整理進來——它們不是授受動詞，但助詞邏
 - [授受表現（あげる・もらう・くれる）](https://gilbert83416.github.io/JapaneseLearning/文法/授受表現.html): 中文「給」一個字搞定，日文要看東西往哪個方向移動，而且說話者永遠是座標原點。這一頁是 N4 的分水嶺。
 - [接續詞（句子的連接）](https://gilbert83416.github.io/JapaneseLearning/文法/接續詞.html): 接續詞放在句首，連接前後兩句。重點不是意思，而是能不能放句中、以及同義詞之間的細微差別。
 - [敬語対照表（尊敬語・謙讓語・丁寧語）](https://gilbert83416.github.io/JapaneseLearning/文法/敬語対照表.html): 把兩層敬語疊在一起是錯的，日本人聽起來反而刺耳。
